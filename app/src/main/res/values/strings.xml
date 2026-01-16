@@ -1,9 +1,10 @@
 <resources>
-    <string name="app_name">ListaNotatek</string>
-    <string name="hint_now">Nowy element</string>
-    <string name="btn_add">DODAJ</string>
+    <string name="app_name">Notatki</string>
 
-    <string-array name="start_notes">
+    <string name="podpowiedz_nowa_notatka">Wpisz notatkę</string>
+    <string name="przycisk_dodaj">DODAJ</string>
+
+    <string-array name="notatki_startowe">
         <item>Zakupy: chleb, masło, ser</item>
         <item>Do zrobienia: obiad, umyć podłogi</item>
         <item>Weekend: kino, spacer z psem</item>
